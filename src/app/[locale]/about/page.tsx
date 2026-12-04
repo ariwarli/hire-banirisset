@@ -14,7 +14,14 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "AboutPage" });
   const bio = t.raw("bio") as string[];
-  return { title: t("title"), description: bio[0] };
+  // Absolute title: the layout template appends " — Bani Risset", and
+  // AboutPage.title is already "Bani Risset", which produced the duplicate
+  // "Bani Risset — Bani Risset".
+  const absoluteTitle =
+    locale === "id"
+      ? "Tentang Bani Risset — Konsultan Digital & AI Strategist"
+      : "About Bani Risset — Digital & AI Consultant";
+  return { title: { absolute: absoluteTitle }, description: bio[0] };
 }
 
 interface Achievement {

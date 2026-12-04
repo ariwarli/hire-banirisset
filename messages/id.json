@@ -8,7 +8,7 @@
     "availableForProjects": "Terbuka untuk kolaborasi baru"
   },
   "Footer": {
-    "tagline": "Konsultan Digital & AI Strategist — sejak 2008.",
+    "tagline": "Konsultan Digital & AI Strategist sejak 2008. Membantu pemilik usaha non-teknis memakai AI, automasi, dan sistem digital yang beneran kepake.",
     "rights": "Seluruh hak cipta dilindungi.",
     "quickLinks": "Tautan Cepat",
     "connect": "Terhubung",
@@ -43,8 +43,8 @@
   },
   "HomePage": {
     "hero": {
-      "h1": "AI Strategy, Automation & Digital Transformation for Businesses and NGOs",
-      "lead": "Membantu bisnis dan organisasi menemukan peluang teknologi, membangun sistem digital, dan menerapkan AI untuk kebutuhan yang nyata.",
+      "h1": "Strategi AI, Automasi, dan Transformasi Digital untuk Business Owner",
+      "lead": "Membantu pemilik usaha yang tidak berlatar teknis menemukan peluang teknologi, membangun sistem digital, dan memakai AI untuk kebutuhan yang nyata.",
       "prompt": "Sedang merencanakan proyek digital, kebutuhan implementasi AI, atau transformasi digital?",
       "cta": "Book Consultation",
       "ctaSecondary": "Lihat Proyek"
@@ -103,10 +103,10 @@
       ]
     },
     "supportingPosition": {
-      "heading": "Technology is only useful when it solves the right problem.",
+      "heading": "Teknologi yang beneran kepake.",
       "body": [
         "Pendekatan dimulai dari kebutuhan.",
-        "Kemudian proses, data, teknologi, dan implementasi disusun sesuai konteks organisasi."
+        "Kemudian proses, data, teknologi, dan implementasi disusun sesuai konteks perusahaan."
       ]
     },
     "closingCta": {

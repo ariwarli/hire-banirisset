@@ -8,7 +8,7 @@
     "availableForProjects": "Available for new projects"
   },
   "Footer": {
-    "tagline": "Digital & AI Consultant — since 2008.",
+    "tagline": "Digital & AI Consultant since 2008. Helping non-technical business owners use AI, automation, and digital systems that actually get used.",
     "rights": "All rights reserved.",
     "quickLinks": "Quick Links",
     "connect": "Connect",
@@ -43,8 +43,8 @@
   },
   "HomePage": {
     "hero": {
-      "h1": "AI Strategy, Automation & Digital Transformation for Businesses and NGOs",
-      "lead": "Helping businesses and organizations find technology opportunities, build digital systems, and apply AI to real needs.",
+      "h1": "AI Strategy, Automation & Digital Transformation for Business Owners",
+      "lead": "Helping non-technical business owners find technology opportunities, build digital systems, and apply AI to real needs.",
       "prompt": "Planning a digital project, an AI implementation need, or a digital transformation?",
       "cta": "Book Consultation",
       "ctaSecondary": "View Projects"
@@ -103,10 +103,10 @@
       ]
     },
     "supportingPosition": {
-      "heading": "Technology is only useful when it solves the right problem.",
+      "heading": "Technology that actually gets used.",
       "body": [
         "The approach starts with the need.",
-        "Process, data, technology, and implementation are then arranged to fit the organization's context."
+        "Process, data, technology, and implementation are then arranged to fit the company's context."
       ]
     },
     "closingCta": {

@@ -4,7 +4,7 @@ export const CONTACT = {
   bookingUrl: "https://cal.com/banirisset/30min",
   telegramHandle: "@banirisset",
   telegramUrl: "https://t.me/banirisset",
-  email: "gmail@banirisset.com",
+  email: "bani@banirisset.com",
   linkedinUrl: "https://linkedin.com/in/banirisset",
   linkedinHandle: "in/banirisset",
   instagramUrl: "https://www.instagram.com/banirisset/",
@@ -30,5 +30,5 @@ export const SITE = {
   // single-language). Page <title>/description are built per-locale from
   // messages in src/app/[locale]/layout.tsx instead.
   description:
-    "Digital & AI Consultant — Building AI Systems, Automation & Digital Growth for Businesses and NGOs. Since 2008.",
+    "Digital & AI Consultant — Building AI Systems, Automation & Digital Growth for non-technical business owners. Since 2008.",
 } as const;
