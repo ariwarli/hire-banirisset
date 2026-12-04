@@ -53,8 +53,21 @@ export async function generateMetadata({
       siteName: SITE.name,
       locale: locale === "id" ? "id_ID" : "en_US",
       type: "website",
+      images: [
+        {
+          url: `/${locale}/opengraph-image`,
+          width: 1200,
+          height: 630,
+          alt: "Bani Risset - Teknologi yang beneran kepake.",
+        },
+      ],
     },
-    twitter: { card: "summary_large_image", title, description },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [`/${locale}/opengraph-image`],
+    },
     alternates: { languages: { id: "/", en: "/en" } },
     other: { "hero-eyebrow": heroT("eyebrow") },
   };
@@ -68,8 +81,14 @@ function buildJsonLd(locale: string, jobTitle: string, description: string) {
     alternateName: "Bani Risset",
     jobTitle,
     url: `https://${SITE.domain}${locale === "id" ? "" : `/${locale}`}`,
-    email: "mailto:gmail@banirisset.com",
-    sameAs: ["https://linkedin.com/in/banirisset", "https://banirisset.com"],
+    email: "mailto:bani@banirisset.com",
+    sameAs: [
+      "https://linkedin.com/in/banirisset",
+      "https://banirisset.com",
+      "https://www.instagram.com/banirisset/",
+      "https://www.threads.com/@banirisset",
+      "https://www.facebook.com/banirisset.id/",
+    ],
   };
 
   const professionalServiceJsonLd = {
