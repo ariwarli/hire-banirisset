@@ -160,21 +160,15 @@ const iklanSeo: PortfolioItem[] = [
 // ─────────────────────────────────────────────────────────────────
 const socialMedia: PortfolioItem[] = [
   {
-    client: 'Syahrini',
+    client: 'Selebritis Nasional',
+    clientEn: 'National Celebrity',
     category: 'social-media',
     year: '2016',
     metric: 'Full campaign viral, coverage Kompas.com',
     metricEn: 'Viral full campaign, Kompas.com coverage',
   },
   {
-    client: 'Dona Arsinta',
-    category: 'social-media',
-    year: '2017',
-    metric: 'Social media KPAK Jakarta',
-    metricEn: 'Social media management KPAK Jakarta',
-  },
-  {
-    client: 'Bryan — Aktifis Kesehatan',
+    client: 'Bryan — Aktivis Kesehatan',
     clientEn: 'Bryan — Health Activist',
     category: 'social-media',
     year: '2018',
@@ -182,7 +176,8 @@ const socialMedia: PortfolioItem[] = [
     metricEn: 'Health-focused social media campaign',
   },
   {
-    client: 'Jamil Azzaini',
+    client: 'Motivator Nasional',
+    clientEn: 'National Motivational Speaker',
     category: 'social-media',
     year: '2020',
     metric: 'Media campaign motivasi nasional',
