@@ -64,7 +64,7 @@
           "no": "02",
           "title": "Digital Transformation",
           "body": [
-            "Connecting an organization's needs with the right strategy, process, and technology.",
+            "Connecting a company's needs with the right strategy, process, and technology.",
             "Covers process digitization, knowledge management, documentation, and information system development."
           ]
         },
@@ -72,7 +72,7 @@
           "no": "03",
           "title": "Custom Digital Systems",
           "body": [
-            "Building websites, LMS, repositories, membership systems, and web applications tailored to an organization's needs.",
+            "Building websites, LMS, repositories, membership systems, and web applications tailored to a company's needs.",
             "The focus isn't just building a system. The system has to fit how people actually work and what they're trying to achieve."
           ]
         },
@@ -80,7 +80,7 @@
           "no": "04",
           "title": "Digital Visibility & Growth",
           "body": [
-            "Helping organizations improve visibility and reach their audience through relevant digital strategy."
+            "Helping companies improve visibility and reach their audience through relevant digital strategy."
           ],
           "tags": ["SEO", "GEO/AEO", "Google Business Profile", "Social media", "Digital campaigns"]
         },
@@ -231,7 +231,7 @@
   "WorkPage": {
     "eyebrow": "Work",
     "title": "All Projects",
-    "desc": "Selected case studies from since 2008 building digital systems for businesses and NGOs.",
+    "desc": "Selected case studies from since 2008 building digital systems for business owners.",
     "zoneB": {
       "title": "All Projects",
       "count": "{count} projects"
@@ -255,7 +255,7 @@
     "experienceLabel": "since 2008",
     "bio": [
       "Starting from website and digital system development, work experience grew into digital transformation, automation, knowledge management, and AI.",
-      "Over more than 18 years, projects have been carried out for government, NGOs, companies, and organizations with a wide range of digital needs. That experience spans system development, digital marketing, information management, and the implementation of new technology.",
+      "Over more than 18 years, projects have been carried out for government, companies, and civil society organizations with a wide range of digital needs. That experience spans system development, digital marketing, information management, and the implementation of new technology.",
       "Experience in technology has also run alongside work in health, advocacy, and civil society organizations. That combination helps in seeing digital needs not just from the technology side, but also from work processes and organizational needs."
     ],
     "bioP4Prefix": "Today, the main focus is on ",
@@ -273,7 +273,7 @@
       },
       {
         "title": "Across sectors and needs",
-        "desc": "Experienced handling digital needs for government, NGOs, companies, advocacy networks, and small businesses."
+        "desc": "Experienced handling digital needs for government, companies, advocacy networks, and small businesses."
       },
       {
         "title": "Digital systems and platforms",
@@ -281,7 +281,7 @@
       },
       {
         "title": "AI and automation",
-        "desc": "Developed AI automation solutions, chatbots, and AI training material for organizations and businesses."
+        "desc": "Developed AI automation solutions, chatbots, and AI training material for businesses."
       },
       {
         "title": "Certifications and skills development",
@@ -305,8 +305,8 @@
         {
           "name": "Teras Digital Tech",
           "body": [
-            "Since 2008, the work has covered digital transformation and information system development for clients in government, NGOs, and the private sector.",
-            "Development includes AI automation, LMS, digital repositories, custom web development, and various digital systems for organizations and businesses."
+            "Since 2008, the work has covered digital transformation and information system development for clients in government and the private sector.",
+            "Development includes AI automation, LMS, digital repositories, custom web development, and various digital systems for businesses."
           ]
         },
         {
@@ -323,7 +323,7 @@
           ]
         }
       ],
-      "closing": "That experience is part of a journey from technology development toward work that combines strategy, systems, and organizational needs."
+      "closing": "That experience is part of a journey from technology development toward work that combines strategy, systems, and business needs."
     },
     "testimonials": {
       "title": "What Clients Say",

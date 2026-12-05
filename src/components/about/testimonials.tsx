@@ -27,13 +27,13 @@ const REVIEWS: Testimonial[] = [
     source: "Bedah Personal Brand",
   },
   {
-    quote: "Pelatihan AI dan penggunaan prompt sangat bermangfaat",
+    quote: "Pelatihan AI dan penggunaan prompt sangat bermanfaat",
     name: "Munggar Agan",
     source: "Kelas AI",
   },
   {
     quote:
-      "ikut kelas ini meskipun singkat tapi sangat bermanfaat sekali kita jadi tidak gaptek dan bisa bikin logo serta bikin konten [ iklan sendiri ] unk mengembangkan usaha kita",
+      "ikut kelas ini meskipun singkat tapi sangat bermanfaat sekali kita jadi tidak gaptek dan bisa bikin logo serta bikin konten [ iklan sendiri ] untuk mengembangkan usaha kita",
     name: "Ai Marfuah",
     source: "Kelas AI UMKM",
   },
