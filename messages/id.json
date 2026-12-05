@@ -64,7 +64,7 @@
           "no": "02",
           "title": "Digital Transformation",
           "body": [
-            "Menghubungkan kebutuhan organisasi dengan strategi, proses, dan teknologi yang tepat.",
+            "Menghubungkan kebutuhan perusahaan dengan strategi, proses, dan teknologi yang tepat.",
             "Mencakup digitalisasi proses, knowledge management, dokumentasi, dan pengembangan sistem informasi."
           ]
         },
@@ -72,7 +72,7 @@
           "no": "03",
           "title": "Custom Digital Systems",
           "body": [
-            "Membangun website, LMS, repository, membership system, dan aplikasi web yang disesuaikan dengan kebutuhan organisasi.",
+            "Membangun website, LMS, repository, membership system, dan aplikasi web yang disesuaikan dengan kebutuhan perusahaan.",
             "Fokusnya bukan sekadar membuat sistem. Sistem harus sesuai dengan cara kerja dan tujuan pengguna."
           ]
         },
@@ -80,7 +80,7 @@
           "no": "04",
           "title": "Digital Visibility & Growth",
           "body": [
-            "Membantu organisasi meningkatkan visibilitas dan menjangkau audiens melalui strategi digital yang relevan."
+            "Membantu perusahaan meningkatkan visibilitas dan menjangkau audiens melalui strategi digital yang relevan."
           ],
           "tags": ["SEO", "GEO/AEO", "Google Business Profile", "Social media", "Digital campaigns"]
         },
@@ -231,7 +231,7 @@
   "WorkPage": {
     "eyebrow": "Work",
     "title": "Seluruh Proyek",
-    "desc": "Case study terpilih dari sejak 2008 membangun sistem digital untuk bisnis dan NGO.",
+    "desc": "Case study terpilih dari sejak 2008 membangun sistem digital untuk business owners.",
     "zoneB": {
       "title": "Semua Project",
       "count": "{count} project"
@@ -255,7 +255,7 @@
     "experienceLabel": "sejak 2008",
     "bio": [
       "Berawal dari pengembangan website dan sistem digital, pengalaman kerja berkembang ke digital transformation, automation, knowledge management, dan AI.",
-      "Selama lebih dari 18 tahun, berbagai proyek dikerjakan untuk pemerintah, NGO, perusahaan, dan organisasi dengan kebutuhan digital yang beragam. Pengalaman tersebut mencakup pengembangan sistem, digital marketing, pengelolaan informasi, hingga implementasi teknologi baru.",
+      "Selama lebih dari 18 tahun, berbagai proyek dikerjakan untuk pemerintah, perusahaan, dan organisasi masyarakat sipil dengan kebutuhan digital yang beragam. Pengalaman tersebut mencakup pengembangan sistem, digital marketing, pengelolaan informasi, hingga implementasi teknologi baru.",
       "Pengalaman di bidang teknologi juga berjalan berdampingan dengan pekerjaan di sektor kesehatan, advokasi, dan organisasi masyarakat sipil. Kombinasi ini membantu melihat kebutuhan digital bukan hanya dari sisi teknologi, tetapi juga dari proses kerja dan kebutuhan organisasi."
     ],
     "bioP4Prefix": "Saat ini, fokus utama berada pada ",
@@ -273,7 +273,7 @@
       },
       {
         "title": "Lintas sektor dan kebutuhan",
-        "desc": "Berpengalaman mengerjakan kebutuhan digital untuk pemerintah, NGO, perusahaan, jaringan advokasi, dan UMKM."
+        "desc": "Berpengalaman mengerjakan kebutuhan digital untuk pemerintah, perusahaan, jaringan advokasi, dan UMKM."
       },
       {
         "title": "Sistem digital dan platform",
@@ -281,7 +281,7 @@
       },
       {
         "title": "AI dan automation",
-        "desc": "Mengembangkan solusi AI automation, chatbot, serta materi dan pelatihan AI untuk kebutuhan organisasi dan bisnis."
+        "desc": "Mengembangkan solusi AI automation, chatbot, serta materi dan pelatihan AI untuk kebutuhan perusahaan dan bisnis."
       },
       {
         "title": "Sertifikasi dan pengembangan kompetensi",
@@ -305,8 +305,8 @@
         {
           "name": "Teras Digital Tech",
           "body": [
-            "Sejak 2008, pekerjaan mencakup transformasi digital dan pengembangan sistem informasi untuk klien dari sektor pemerintah, NGO, dan swasta.",
-            "Pengembangan meliputi AI automation, LMS, repository digital, custom web development, serta berbagai sistem digital untuk kebutuhan organisasi dan bisnis."
+            "Sejak 2008, pekerjaan mencakup transformasi digital dan pengembangan sistem informasi untuk klien dari sektor pemerintah dan swasta.",
+            "Pengembangan meliputi AI automation, LMS, repository digital, custom web development, serta berbagai sistem digital untuk kebutuhan perusahaan dan bisnis."
           ]
         },
         {
@@ -323,7 +323,7 @@
           ]
         }
       ],
-      "closing": "Pengalaman tersebut menjadi bagian dari perjalanan dari pengembangan teknologi menuju pekerjaan yang menggabungkan strategi, sistem, dan kebutuhan organisasi."
+      "closing": "Pengalaman tersebut menjadi bagian dari perjalanan dari pengembangan teknologi menuju pekerjaan yang menggabungkan strategi, sistem, dan kebutuhan perusahaan."
     },
     "testimonials": {
       "title": "Apa Kata Klien",
