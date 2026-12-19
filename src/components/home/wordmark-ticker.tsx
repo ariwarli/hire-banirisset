@@ -23,6 +23,7 @@ const WORDMARKS = [
   "Its Me Lasagna",
   "Baby Jim Aditya",
   "Rutgers",
+  "The Asia Foundation",
 ];
 
 export function WordmarkTicker() {
