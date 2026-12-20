@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import { routing } from "@/i18n/routing";
 import { SiteShell } from "@/components/layout/site-shell";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import { SITE } from "@/lib/constants";
 
 const archivo = Archivo({
@@ -142,6 +143,7 @@ export default async function LocaleLayout({
         />
         <NextIntlClientProvider>
           <SiteShell>{children}</SiteShell>
+          <ScrollToTop />
         </NextIntlClientProvider>
       </body>
     </html>
